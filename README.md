@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm <strong>GuoYuanhao</strong> 👋</h1>
+<h1 align="center">Hi, I'm <strong>YH</strong> 👋</h1>
 
 <p align="center">
   <picture>
@@ -7,20 +7,14 @@
   </picture>
 </p>
 
+<p align="center"><sub>真金不怕火炼，百炼而后成钢。</sub></p>
+
 <p align="center">
-  Member of <a href="https://github.com/iPPLab">iPPLab</a> · Advised by <a href="https://github.com/yuweihao">Weihao Yu</a><br>
-  <a href="mailto:yuanhaoguo527@gmail.com">Gmail</a> · <a href="mailto:guoyuanhao26@stu.pku.edu.cn">PKU Email</a>
+  Member of <a href="https://github.com/iPPLab">iPPLab</a> · Advised by <a href="https://github.com/yuweihao">Weihao Yu（余伟浩）</a><br>
+  <a href="https://guoyuanhao-git.github.io/">Personal website</a> · <a href="https://scholar.google.com/citations?user=yuwpa-4AAAAJ&amp;hl=en">Google Scholar</a> · <a href="mailto:yuanhaoguo527@gmail.com">Email</a>
 </p>
 
 ---
-
-### Research roadmap · 研究计划
-
-| | 时间 | 计划课题 |
-| :--- | :--- | :--- |
-| **01** | 2026.12 – 2027.06 | **面向长程机器人操作的大模型增强型分层具身智能体研究** |
-| **02** | 2027.03 – 2027.09 | **面向统一表征与动作条件预测的 VLA-WAM 一体化模型研究** |
-| **03** | 2027.06 – 2027.12 | **面向纺织柔性物体操作的仿真基准构建与世界动作模型研究** |
 
 ### Education
 
@@ -57,10 +51,6 @@
   </tr>
 </table>
 
-### Building · PaperPilot
+### Building
 
-**From reading papers to connecting ideas.**
-
-A local-first research workspace for paper discovery, in-depth reading, and knowledge graphs. Built around a researcher's own questions, with macOS and Windows support.
-
-[Explore the project →](https://github.com/guoyuanhao-git/PaperPilot) · [Getting started](https://github.com/guoyuanhao-git/PaperPilot/blob/main/docs/GETTING_STARTED.md) · [Read in Chinese](https://github.com/guoyuanhao-git/PaperPilot/blob/main/README.md)
+[**PaperPilot**](https://github.com/guoyuanhao-git/PaperPilot) — A local-first workspace for discovering papers, reading deeply, and connecting ideas.

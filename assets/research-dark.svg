@@ -16,7 +16,7 @@
     }
   </style>
   <defs><clipPath id="typing"><rect class="reveal" x="50" y="0" width="620" height="56"/></clipPath></defs>
-  <g class="line" style="animation-delay: -18s"><g clip-path="url(#typing)"><text x="360" y="35" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="23" font-weight="500">LLM-Augmented Hierarchical Agents</text></g></g>
-  <g class="line" style="animation-delay: -12s"><g clip-path="url(#typing)"><text x="360" y="35" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="23" font-weight="500">Unified VLA &amp; World-Action Models</text></g></g>
-  <g class="line" style="animation-delay: -6s"><g clip-path="url(#typing)"><text x="360" y="35" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="23" font-weight="500">Textile Manipulation &amp; Simulation</text></g></g>
+  <g class="line" style="animation-delay: -18s"><g clip-path="url(#typing)"><text x="360" y="35" text-anchor="middle" fill="#d5b779" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="23" font-weight="500">LLM-Augmented Hierarchical Agents</text></g></g>
+  <g class="line" style="animation-delay: -12s"><g clip-path="url(#typing)"><text x="360" y="35" text-anchor="middle" fill="#d5b779" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="23" font-weight="500">Unified VLA &amp; World-Action Models</text></g></g>
+  <g class="line" style="animation-delay: -6s"><g clip-path="url(#typing)"><text x="360" y="35" text-anchor="middle" fill="#d5b779" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="23" font-weight="500">Textile Manipulation &amp; Simulation</text></g></g>
 </svg>
