@@ -1,24 +1,36 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Yuanhao Guo — Embodied AI and robot learning" width="100%">
-</picture>
+<h1 align="center">Hi, I'm <strong>GuoYuanhao</strong> 👋</h1>
 
-I research **embodied AI**, with a focus on robot learning and efficient action generation.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg">
+    <img src="assets/research-light.svg" width="720" alt="Research plans: LLM-augmented hierarchical agents; unified VLA and world-action models; textile manipulation and simulation benchmarks">
+  </picture>
+</p>
 
-Member of [iPPLab](https://github.com/iPPLab), advised by [Weihao Yu](https://github.com/yuweihao).
+<p align="center">
+  Member of <a href="https://github.com/iPPLab">iPPLab</a> · Advised by <a href="https://github.com/yuweihao">Weihao Yu</a><br>
+  <a href="mailto:yuanhaoguo527@gmail.com">Gmail</a> · <a href="mailto:guoyuanhao26@stu.pku.edu.cn">PKU Email</a>
+</p>
 
-**Gmail:** `yuanhaoguo527@gmail.com`<br>
-**PKU Email:** `guoyuanhao26@stu.pku.edu.cn`
+---
+
+### Research roadmap · 研究计划
+
+| | 时间 | 计划课题 |
+| :--- | :--- | :--- |
+| **01** | 2026.12 – 2027.06 | **面向长程机器人操作的大模型增强型分层具身智能体研究** |
+| **02** | 2027.03 – 2027.09 | **面向统一表征与动作条件预测的 VLA-WAM 一体化模型研究** |
+| **03** | 2027.06 – 2027.12 | **面向纺织柔性物体操作的仿真基准构建与世界动作模型研究** |
 
 ### Education
 
 <table>
   <tr>
-    <td width="76" align="center" valign="middle">
+    <td width="88" align="center" valign="middle">
       <a href="https://www.pku.edu.cn/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/pku-dark.png">
-          <img src="assets/pku.png" alt="Peking University seal" width="52" height="52">
+          <img src="assets/pku.png" alt="Peking University seal" width="64">
         </picture>
       </a>
     </td>
@@ -29,11 +41,11 @@ Member of [iPPLab](https://github.com/iPPLab), advised by [Weihao Yu](https://gi
     </td>
   </tr>
   <tr>
-    <td width="76" align="center" valign="middle">
+    <td width="88" align="center" valign="middle">
       <a href="https://www.whu.edu.cn/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/whu-dark.png">
-          <img src="assets/whu.png" alt="Wuhan University seal" width="52" height="52">
+          <img src="assets/whu.png" alt="Wuhan University seal" width="64">
         </picture>
       </a>
     </td>
@@ -44,11 +56,6 @@ Member of [iPPLab](https://github.com/iPPLab), advised by [Weihao Yu](https://gi
     </td>
   </tr>
 </table>
-
-### Research interests
-
-- **Robot learning** — world-action models, vision-language-action models, and robot manipulation.
-- **Efficient action generation** — understanding when a single forward pass can replace iterative generation.
 
 ### Building · PaperPilot
 
